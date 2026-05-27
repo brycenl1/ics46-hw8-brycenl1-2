@@ -1,0 +1,4 @@
+/home/brycenl1/hw/hw-8-brycenl1/build/CMakeFiles/main.dir
+/home/brycenl1/hw/hw-8-brycenl1/build/CMakeFiles/student_gtests.dir
+/home/brycenl1/hw/hw-8-brycenl1/build/CMakeFiles/edit_cache.dir
+/home/brycenl1/hw/hw-8-brycenl1/build/CMakeFiles/rebuild_cache.dir
