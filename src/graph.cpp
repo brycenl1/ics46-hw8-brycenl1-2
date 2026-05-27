@@ -31,7 +31,7 @@ void DisjointSet::unionSets(Vertex x, Vertex y){
     Vertex rootx = findSet(x);
     Vertex rooty = findSet(y);
     if (rootx != rooty) {
-        subsets[rootx].parent = rooty; 
+        subsets[rooty].parent = rootx; 
     }
 }
 
@@ -113,22 +113,19 @@ VertexList dfs(const Graph& graph, Vertex startVertex){
     vector<bool> visited(graph.numVertices, false);
     stack<Vertex> s;
 
+    visited[startVertex] = true;
     s.push(startVertex);
 
     while (!s.empty()){
         Vertex v = s.top();
         s.pop();
-        
-        if (visited[v]) {
-            continue;
-        }
-        visited[v] = true;
         visited_order.push_back(v);
 
         VertexList neighbors = graph.edges_from(v);
-        
+
         for (Vertex w : neighbors){
             if (!visited[w]) {
+                visited[w] = true;
                 s.push(w);
             }
         }
