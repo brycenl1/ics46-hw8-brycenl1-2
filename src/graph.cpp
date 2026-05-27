@@ -31,7 +31,7 @@ void DisjointSet::unionSets(Vertex x, Vertex y){
     Vertex rootx = findSet(x);
     Vertex rooty = findSet(y);
     if (rootx != rooty) {
-        subsets[rooty].parent = rootx; 
+        subsets[rootx].parent = rooty; 
     }
 }
 
